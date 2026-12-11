@@ -9,3 +9,13 @@
 /mecanica/dacia-sandero-cambiar-bateria      /mecanica/baterias      301
 /mecanica/hyundai-tucson-cambiar-bateria     /mecanica/baterias      301
 /mecanica/peugeot-3008-cambiar-bombilla      /mecanica/bombillas     301
+
+# Fix GSC - 301s de hubs .html
+/itv-extremadura.html    /itv-extremadura    301
+/itv-asturias.html       /itv-asturias       301
+/itv-cantabria.html      /itv-cantabria      301
+/itv-aragon.html         /itv-aragon         301
+/itv-baleares.html       /itv-baleares       301
+/itv-castillalamancha.html /itv-castillalamancha 301
+/itv-castillayleon.html  /itv-castillayleon  301
+/itv-murcia.html         /itv-murcia         301
